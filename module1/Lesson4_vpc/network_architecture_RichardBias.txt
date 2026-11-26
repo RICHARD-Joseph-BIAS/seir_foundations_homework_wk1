@@ -1,0 +1,7 @@
+The network architecture is design to be in one region, such as "us-east-1a." 
+The important aspect of the network is to be built in the "Public" Domain. 
+This will is sure that the network can reach the world wide web = internet.
+
+The main network used is as follows:
+
+10.20.0.0/16
